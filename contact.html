@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Kripa:wght@100..900&family=Noto+Sans+JP:wght@100..900&family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>ポートフォリオ|Contact</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="inner-wrap">
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="メニュー開閉">
+        <img class="menu-head" src="images/menuhan.svg" alt="">
+        <img class="menu-hover" src="images/menuhan-change.svg" alt="">
+      </button>
+    </div>
+    <nav id="drawer" class="drawer main-text">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p id="menu-close" class="menu-close">
+        <img class="close-btn" src="images/close.svg" alt="メニューを閉じる">
+        <img class="close-hover" src="images/close-change.svg" alt="">
+      </p>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="head">
+        <img src="images/contact-head2.jpg" alt="">
+        <div class="inner-wrap">
+          <h2 class="heading-text heading-copy">Contact</h2>
+        </div>
+      </div>
+      <div class="inner-wrap">
+        <p class="contact-lead">
+          ご覧いただきありがとうございます。<br>
+          ご質問などがございましたら、下記フォームよりご連絡ください。
+        </p>
+        <form action="">
+          <p><label>
+            お名前<span class="required">（必須）</span>
+            <input type="text" name="user_name"></label></p>
+          <p><label>
+            メールアドレス<span class="required">（必須）</span>
+            <input type="email" name="user_mail"></label></p>
+          <p><label>お問い合わせ内容<span class="required">（必須）</span>
+            <textarea name="message" id=""></textarea></label></p>
+          <p class="send-btn">
+            <button type="submit" class="submit-btn">
+              <img class="send-head" src="images/send.svg" alt="送信する">
+              <img class="send-hover" src="images/send-change.svg" alt="">
+            </button>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <div class="bottom-area">
+      <div class="inner-wrap">
+        <p class="top-arrow">
+          <a href="contact.html">
+            <img class="arrow-btn" src="images/toparrow.svg" alt="ページの先頭へ戻る">
+            <img class="arrow-hover" src="images/toparrow-change.svg" alt="">
+          </a>
+        </p>
+        <footer class="footer">
+          <small>© 2026 Hanako Yamada</small>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

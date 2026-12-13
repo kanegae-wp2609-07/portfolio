@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Kripa:wght@100..900&family=Noto+Sans+JP:wght@100..900&family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>ポートフォリオ|Works</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="inner-wrap">
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="メニュー開閉">
+        <img class="menu-head" src="images/menuhan.svg" alt="">
+        <img class="menu-hover" src="images/menuhan-change.svg" alt="">
+      </button>
+    </div>
+    <nav id="drawer" class="drawer main-text">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p id="menu-close" class="menu-close">
+        <img class="close-btn" src="images/close.svg" alt="メニューを閉じる">
+        <img class="close-hover" src="images/close-change.svg" alt="">
+      </p>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="head">
+        <img src="images/works-head.jpg" alt="">
+        <div class="inner-wrap">
+          <h2 class="heading-text heading-copy">Works</h2>
+        </div>
+      </div>
+      <div class="inner-wrap">
+        <ul class="works-list">
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="js-modal-open" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
+              <img src="images/tentative.jpg" alt="">
+              <p class="main-text">作品名</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="bottom-area">
+      <div class="inner-wrap">
+        <p class="top-arrow">
+          <a href="works.html">
+            <img class="arrow-btn" src="images/toparrow.svg" alt="ページの先頭へ戻る">
+            <img class="arrow-hover" src="images/toparrow-change.svg" alt="">
+          </a>
+        </p>
+        <footer class="footer">
+          <small>© 2026 Hanako Yamada</small>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <div id="work-modal" class="modal">
+    <div class="modal-overlay js-modal-close"></div>
+    <div class="modal-content">
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="">
+        <h3 id="modal-title" class="title-text"></h3>
+        <p id="modal-desc"></p>
+      </div>
+      <p class="menu-close modal-close-btn js-modal-close">
+        <img class="close-btn" src="images/close.svg" alt="モーダルウィンドウを閉じる">
+        <img class="close-hover" src="images/close-change.svg" alt="">
+      </p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
