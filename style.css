@@ -8,6 +8,7 @@ body {
   font-size: 16px;
   color: var(--color-text);
   background-color: var(--color-bace);
+  line-break: strict;
 }
 
 img {
@@ -44,7 +45,6 @@ img {
 .sub-text {
   font-size: 24px;
 }
-
 
 /* レイアウト
 ============================ */
@@ -140,7 +140,7 @@ img {
   position: relative;
   display: inline-block;
   margin-top: auto;
-  margin-bottom: 0;
+  margin-bottom: 20%;
 }
 
 .drawer li a:hover {
@@ -196,7 +196,7 @@ img {
   color: var(--color-bace);
 }
 
-/* footer
+/* bottom-area
 ============================ */
 .footer {
   text-align: center;
@@ -249,6 +249,15 @@ img {
   margin-top: auto;
 }
 
+/* letter-area
+============================ */
+.letter-area {
+  background-color: var(--color-text-back);
+  padding: 16px;
+  border-radius: 16px;
+  width: 560px;
+}
+
 /* index
 ============================ */
 .area {
@@ -265,10 +274,10 @@ img {
 ============================ */
 .left-area {
   position: relative;
-  min-height: 1000px;
+  height: 1000px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  padding-top: 160px;
 }
 
 .left-area .hero img {
@@ -277,7 +286,30 @@ img {
   left: 0;
   width: 100%;
   height: 1000px;
+  mix-blend-mode: color();
   z-index: 0;
+}
+
+/* .hero{
+position: relative;
+display: inline-block;
+overflow: hidden;
+}
+
+.hero img{
+  display: block;
+  width: 100%;
+  height: auto;
+} */
+
+.hero ::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(39, 76, 39, 0.5);
 }
 
 .left-area .inner-wrap {
@@ -304,6 +336,7 @@ img {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
+  padding-top: 80px;
   gap: 24px 0;
   z-index: 1;
 }
@@ -373,6 +406,7 @@ img {
   width: 240px;
   height: 240px;
   border-radius: 16px;
+  margin-bottom: 8px;
 }
 
 .works-list li a:hover .main-text {
@@ -380,80 +414,55 @@ img {
   text-decoration: underline solid var(--color-accent) 2px;
 }
 
-/* モーダルウィンドウ
+/* works 戻る
 ============================ */
-.modal {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  z-index: 200;
-}
-
-.modal.is-open {
-  display: flex;
-}
-
-.modal-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.6);
-}
-
-.modal-content {
+.return-btn {
   position: relative;
-  width: 400px;
-  height: 592px;
-  background-color: var(--color-bace);
-  border-radius: 16px;
-  padding: 40px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  z-index: 1;
+  display: inline-block;
+  margin-top: 16px;
 }
 
-.modal-close {
+.return-btn .return-head,
+.return-btn .return-hover {
+  display: block;
+}
+
+.return-btn .return-hover {
   position: absolute;
-  top: 16px;
-  right: 16px;
-  background: none;
-  border: none;
+  top: 0;
+  left: 0;
+  opacity: 0;
 }
 
-.modal-close-btn {
-  margin-top: auto;
-  margin-bottom: 0;
+.return-btn:hover .return-head {
+  opacity: 0;
 }
 
-.modal-body img {
-  width: 240px;
-  height: 240px;
-  border-radius: 16px;
-  margin-bottom: 8px;
+.return-btn:hover .return-hover {
+  opacity: 1;
 }
 
-.modal-body h3 {
-  margin-bottom: 32px;
-}
-
-/* about
+/* works-detail
 ============================ */
-.about-list {
+.detail-list {
   display: flex;
-  align-items: flex-start;
-  gap: 64px;
+  justify-content: space-evenly;
   padding: 80px 0;
 }
 
+.detail-list ul {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  list-style: none;
+}
+
+.detail-list h3 {
+  margin-bottom: 8px;
+}
+
+/* portrait 共通　画像と名前
+============================ */
 .portrait {
   display: flex;
   flex-direction: column;
@@ -471,10 +480,19 @@ img {
   margin-top: 8px;
 }
 
+/* about
+============================ */
+.about-list {
+  display: flex;
+  justify-content: center;
+  gap: 64px;
+  padding: 80px 0;
+}
+
 .about-list ul {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 40px;
   list-style: none;
 }
 
@@ -485,12 +503,12 @@ img {
 /* contact
 ============================ */
 .contact-lead {
-  width: 656px;
+  width: 720px;
   margin: 80px auto 0;
 }
 
 form {
-  width: 656px;
+  width: 720px;
   padding: 80px 0;
   margin: 0 auto;
 }
@@ -550,16 +568,16 @@ form>p {
   opacity: 1;
 }
 
-
-
-/*スマホ版 （ブレイクポイント800px）
+/*スマホ版 （ブレイクポイント912px）
 ============================ */
-@media screen and (max-width:800px) {
+@media screen and (max-width:912px) {
 
-  /* 見出し
+  /* letter-area
   ---------------------------- */
-  .head {
-    height: 140px;
+  .letter-area,
+  .detail-list ul {
+    width: 92%;
+    max-width: 560px;
   }
 
   /* index
@@ -583,31 +601,30 @@ form>p {
 
   .head-copy {
     flex-direction: column;
-    align-items: center;
     gap: 8px;
   }
 
-  /* ボタン
+  /* index ボタン
   ---------------------------- */
-   .leaf-btn {
+  .leaf-btn {
     flex-direction: column;
     align-items: center;
     gap: 64px;
-    padding-top: 64px;
+    padding: 64px 0;
   }
 
   .leaf-btn li,
   .leaf-btn li:first-child {
-    width: auto; 
+    width: auto;
   }
 
   .leaf-btn li:first-child a {
     width: auto;
   }
 
-/* works
+  /* works
   ---------------------------- */
-.works-list {
+  .works-list {
     grid-template-columns: 1fr;
   }
 
@@ -618,18 +635,24 @@ form>p {
     aspect-ratio: 1 / 1;
   }
 
-   /* モーダルウィンドウ
+  /* works 作品詳細
   ---------------------------- */
-  .modal-content {
-    width: 92%;
-    min-height: auto;
+  .detail-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
   }
 
-/* about
+  /* about
   ---------------------------- */
   .about-list {
     flex-direction: column;
     align-items: center;
+  }
+
+  .about-list li {
+    width: 100%;
+    margin: 0 auto;
   }
 
   /* contact
@@ -637,6 +660,6 @@ form>p {
   .contact-lead,
   form {
     width: 92%;
-    max-width: 656px;
+    max-width: 720px;
   }
 }
