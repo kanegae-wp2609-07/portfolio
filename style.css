@@ -103,6 +103,34 @@ img {
   opacity: 1;
 }
 
+/* ホバーボタン
+============================ */
+.menu-btn {
+  position: relative;
+  display: inline-block;
+}
+
+.menu-btn .menu-head,
+.menu-btn .menu-hover {
+  display: block;
+}
+
+.menu-btn .menu-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.menu-btn:hover .menu-head {
+  opacity: 0;
+}
+
+.menu-btn:hover .menu-hover {
+  opacity: 1;
+}
+
+
 /* ドロワーメニュー
 ============================ */
 .drawer {
@@ -148,7 +176,7 @@ img {
   text-decoration: underline solid var(--color-accent) 2px;
 }
 
-.menu-close .close-btn,
+/* .menu-close .close-btn,
 .menu-close .close-hover {
   display: block;
 }
@@ -166,7 +194,7 @@ img {
 
 .menu-close:hover .close-hover {
   opacity: 1;
-}
+} */
 
 /* 見出し
 ============================ */
@@ -211,7 +239,7 @@ img {
   text-align: right;
 }
 
-.top-arrow a {
+/* .top-arrow a {
   position: relative;
   display: inline-block;
 }
@@ -234,7 +262,7 @@ img {
 
 .top-arrow a:hover .arrow-hover {
   opacity: 1;
-}
+} */
 
 .right-area .inner-wrap {
   width: 100%;
@@ -255,7 +283,8 @@ img {
   background-color: var(--color-text-back);
   padding: 16px;
   border-radius: 16px;
-  width: 560px;
+  width: 100%;
+  max-width: 560px;
 }
 
 /* index
@@ -280,35 +309,28 @@ img {
   padding-top: 160px;
 }
 
-.left-area .hero img {
+.left-area .hero {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 1000px;
-  mix-blend-mode: color();
   z-index: 0;
 }
 
-/* .hero{
-position: relative;
-display: inline-block;
-overflow: hidden;
-}
-
-.hero img{
+.left-area .hero img {
   display: block;
   width: 100%;
-  height: auto;
-} */
+  height: 100%;
+  object-fit: cover;
+}
 
-.hero ::after {
+.left-area .hero::after {
   content: "";
   position: absolute;
   left: 0;
   top: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   background-color: rgba(39, 76, 39, 0.5);
 }
 
@@ -330,12 +352,18 @@ overflow: hidden;
   gap: 80px;
 }
 
+.left-area .hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
 /* index ボタン
 ============================ */
 .leaf-btn {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
+  position: relative;
   padding-top: 80px;
   gap: 24px 0;
   z-index: 1;
@@ -353,7 +381,7 @@ overflow: hidden;
   text-align: center;
 }
 
-.leaf-btn li a .btn,
+/* .leaf-btn li a .btn,
 .leaf-btn li a .btn-hover {
   width: 100%;
   height: auto;
@@ -373,7 +401,7 @@ overflow: hidden;
 
 .leaf-btn li a:hover .btn-hover {
   opacity: 1;
-}
+} */
 
 .leaf-copy {
   color: var(--color-bace);
@@ -422,7 +450,7 @@ overflow: hidden;
   margin-top: 16px;
 }
 
-.return-btn .return-head,
+/* .return-btn .return-head,
 .return-btn .return-hover {
   display: block;
 }
@@ -440,7 +468,7 @@ overflow: hidden;
 
 .return-btn:hover .return-hover {
   opacity: 1;
-}
+} */
 
 /* works-detail
 ============================ */
@@ -503,12 +531,14 @@ overflow: hidden;
 /* contact
 ============================ */
 .contact-lead {
-  width: 720px;
+  width: 92%;
+  max-width: 720px;
   margin: 80px auto 0;
 }
 
 form {
-  width: 720px;
+  width: 92%;
+  max-width: 720px;
   padding: 80px 0;
   margin: 0 auto;
 }
@@ -548,7 +578,7 @@ form>p {
   padding: 0;
 }
 
-.submit-btn .send-head,
+/* .submit-btn .send-head,
 .submit-btn .send-hover {
   display: block;
 }
@@ -566,7 +596,7 @@ form>p {
 
 .submit-btn:hover .send-hover {
   opacity: 1;
-}
+} */
 
 /*スマホ版 （ブレイクポイント912px）
 ============================ */
@@ -577,7 +607,13 @@ form>p {
   .letter-area,
   .detail-list ul {
     width: 92%;
-    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .detail-list h3,
+  .about-list h3 {
+    width: 92%;
+    margin: 0 auto 8px;
   }
 
   /* index
@@ -593,9 +629,12 @@ form>p {
 
   .left-area {
     height: 100vh;
+    justify-content: center;
+    padding-top: 0;
   }
 
-  .left-area .hero img {
+  .left-area .hero img,
+  .left-area .hero {
     height: 100%;
   }
 
@@ -648,11 +687,6 @@ form>p {
   .about-list {
     flex-direction: column;
     align-items: center;
-  }
-
-  .about-list li {
-    width: 100%;
-    margin: 0 auto;
   }
 
   /* contact
