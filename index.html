@@ -17,9 +17,9 @@
 <body>
   <header class="header">
     <div class="inner-wrap">
-      <button id="menu-btn" class="menu-btn" type="button" aria-label="メニュー開閉">
-        <img class="menu-head" src="images/menuhan.svg" alt="">
-        <img class="menu-hover" src="images/menuhan-change.svg" alt="">
+      <button id="menu-btn" class="menu-btn hover-btn" type="button" aria-label="メニュー開閉">
+        <img class="btn-head" src="images/menuhan.svg" alt="">
+        <img class="btn-hover" src="images/menuhan-change.svg" alt="">
       </button>
     </div>
     <nav id="drawer" class="drawer main-text">
@@ -29,9 +29,9 @@
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <p id="menu-close" class="menu-close">
-        <img class="close-btn" src="images/close.svg" alt="メニューを閉じる">
-        <img class="close-hover" src="images/close-change.svg" alt="">
+      <p id="menu-close" class="menu-close hover-btn">
+        <img class="btn-head" src="images/close.svg" alt="メニューを閉じる">
+        <img class="btn-hover" src="images/close-change.svg" alt="">
       </p>
     </nav>
   </header>
@@ -55,25 +55,25 @@
     <div class="right-area">
       <div class="inner-wrap">
         <section>
-          <ul class="leaf-btn">
+          <ul class="leaf-btn ">
             <li>
-              <a href="works.html">
-                <img class="btn" src="images/leafhead.svg" alt="">
+              <a href="works.html" class="hover-btn">
+                <img class="btn btn-head" src="images/leafhead.svg" alt="">
                 <img class="btn-hover" src="images/leafhead-change.svg" alt="">
                 <p class="heading-text leaf-copy">作品紹介</p>
                 <p class="title-text">Works</p>
               </a>
             </li>
             <li>
-              <a href="about.html">
-                <img class="btn" src="images/leafhead.svg" alt="">
+              <a href="about.html" class="hover-btn">
+                <img class="btn btn-head" src="images/leafhead.svg" alt="">
                 <img class="btn-hover" src="images/leafhead-change.svg" alt="">
                 <p class="heading-text leaf-copy">自己紹介</p>
                 <p class="title-text">About</p>
               </a>
             </li>
             <li>
-              <a href="contact.html">
+              <a href="contact.html" class="hover-btn">
                 <img class="btn" src="images/leafhead.svg" alt="">
                 <img class="btn-hover" src="images/leafhead-change.svg" alt="">
                 <p class="heading-text leaf-copy">問い合せ</p>
@@ -85,9 +85,9 @@
 
         <div class="bottom-area">
           <p class="top-arrow">
-            <a href="index.html">
-              <img class="arrow-btn" src="images/toparrow.svg" alt="ページの先頭へ戻る">
-              <img class="arrow-hover" src="images/toparrow-change.svg" alt="">
+            <a href="index.html" class="hover-btn">
+              <img class="btn-head" src="images/toparrow.svg" alt="ページの先頭へ戻る">
+              <img class="btn-hover" src="images/toparrow-change.svg" alt="">
             </a>
           </p>
           <footer class="footer">

@@ -78,58 +78,32 @@ img {
   padding: 0 4%;
 }
 
-.menu-btn {
-  position: relative;
-  display: inline-block;
-}
-
-.menu-btn .menu-head,
-.menu-btn .menu-hover {
-  display: block;
-}
-
-.menu-btn .menu-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.menu-btn:hover .menu-head {
-  opacity: 0;
-}
-
-.menu-btn:hover .menu-hover {
-  opacity: 1;
-}
-
 /* ホバーボタン
 ============================ */
-.menu-btn {
+.hover-btn {
   position: relative;
   display: inline-block;
 }
 
-.menu-btn .menu-head,
-.menu-btn .menu-hover {
+.hover-btn .btn-head,
+.hover-btn .btn-hover {
   display: block;
 }
 
-.menu-btn .menu-hover {
+.hover-btn .btn-hover {
   position: absolute;
   top: 0;
   left: 0;
   opacity: 0;
 }
 
-.menu-btn:hover .menu-head {
+.hover-btn:hover .btn-head {
   opacity: 0;
 }
 
-.menu-btn:hover .menu-hover {
+.hover-btn:hover .btn-hover {
   opacity: 1;
 }
-
 
 /* ドロワーメニュー
 ============================ */
@@ -176,26 +150,6 @@ img {
   text-decoration: underline solid var(--color-accent) 2px;
 }
 
-/* .menu-close .close-btn,
-.menu-close .close-hover {
-  display: block;
-}
-
-.menu-close .close-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.menu-close:hover .close-btn {
-  opacity: 0;
-}
-
-.menu-close:hover .close-hover {
-  opacity: 1;
-} */
-
 /* 見出し
 ============================ */
 .head {
@@ -236,33 +190,9 @@ img {
 }
 
 .top-arrow {
-  text-align: right;
+  display: flex;
+  justify-content: flex-end;
 }
-
-/* .top-arrow a {
-  position: relative;
-  display: inline-block;
-}
-
-.top-arrow .arrow-btn,
-.top-arrow .arrow-hover {
-  display: block;
-}
-
-.top-arrow .arrow-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.top-arrow a:hover .arrow-btn {
-  opacity: 0;
-}
-
-.top-arrow a:hover .arrow-hover {
-  opacity: 1;
-} */
 
 .right-area .inner-wrap {
   width: 100%;
@@ -381,28 +311,6 @@ img {
   text-align: center;
 }
 
-/* .leaf-btn li a .btn,
-.leaf-btn li a .btn-hover {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.leaf-btn li a .btn-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.leaf-btn li a:hover .btn {
-  opacity: 0;
-}
-
-.leaf-btn li a:hover .btn-hover {
-  opacity: 1;
-} */
-
 .leaf-copy {
   color: var(--color-bace);
   position: absolute;
@@ -445,30 +353,8 @@ img {
 /* works 戻る
 ============================ */
 .return-btn {
-  position: relative;
-  display: inline-block;
   margin-top: 16px;
 }
-
-/* .return-btn .return-head,
-.return-btn .return-hover {
-  display: block;
-}
-
-.return-btn .return-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.return-btn:hover .return-head {
-  opacity: 0;
-}
-
-.return-btn:hover .return-hover {
-  opacity: 1;
-} */
 
 /* works-detail
 ============================ */
@@ -481,6 +367,7 @@ img {
 .detail-list ul {
   display: flex;
   flex-direction: column;
+  width: 560px;
   gap: 40px;
   list-style: none;
 }
@@ -571,32 +458,33 @@ form>p {
 }
 
 .submit-btn {
-  position: relative;
-  display: inline-block;
   background: none;
   border: none;
   padding: 0;
 }
 
-/* .submit-btn .send-head,
-.submit-btn .send-hover {
-  display: block;
+/* プライバシーポリシー
+============================ */
+.privacy-wrapper {
+  margin: 40px auto;
 }
 
-.submit-btn .send-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
+.privacy-wrapper>* {
+  margin-bottom: 1.8em;
 }
 
-.submit-btn:hover .send-head {
-  opacity: 0;
+.privacy-wrapper h3 {
+  margin-bottom: 1.35em;
+  font-size: 1.25rem;
 }
 
-.submit-btn:hover .send-hover {
-  opacity: 1;
-} */
+/* 404
+============================ */
+.letter-404 {
+  margin: 40px auto;
+  line-height: 2.4;
+}
+
 
 /*スマホ版 （ブレイクポイント912px）
 ============================ */
@@ -695,5 +583,17 @@ form>p {
   form {
     width: 92%;
     max-width: 720px;
+  }
+
+  /* プライバシーポリシー
+  ---------------------------- */
+  .privacy-wrapper {
+    margin: 32px auto;
+  }
+
+  /* 404
+  ---------------------------- */
+  .letter-404 {
+    margin: 32px auto;
   }
 }
