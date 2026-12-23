@@ -453,6 +453,7 @@ form>p {
   margin-bottom: 40px;
 }
 
+.privacy-send,
 .send-btn {
   text-align: center;
 }
@@ -467,6 +468,7 @@ form>p {
 ============================ */
 .privacy-wrapper {
   margin: 40px auto;
+  max-width: 800px;
 }
 
 .privacy-wrapper>* {
@@ -476,6 +478,12 @@ form>p {
 .privacy-wrapper h3 {
   margin-bottom: 1.35em;
   font-size: 1.25rem;
+}
+
+.privacy-wrapper a,
+.privacy-send a,
+.letter-404 a {
+  text-decoration: underline;
 }
 
 /* 404
@@ -585,14 +593,9 @@ form>p {
     max-width: 720px;
   }
 
-  /* プライバシーポリシー
+  /* プライバシーポリシー　404
   ---------------------------- */
-  .privacy-wrapper {
-    margin: 32px auto;
-  }
-
-  /* 404
-  ---------------------------- */
+  .privacy-wrapper,
   .letter-404 {
     margin: 32px auto;
   }
